@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Sol Rosary</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0A0A0E; color: #ccc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 40px 20px; max-width: 800px; margin: 0 auto; }
+        h1 { color: #9945FF; font-size: 2em; margin-bottom: 8px; }
+        h2 { color: #14F195; font-size: 1.4em; margin-top: 32px; margin-bottom: 12px; }
+        h3 { color: #9945FF; font-size: 1.1em; margin-top: 20px; margin-bottom: 8px; }
+        p { margin-bottom: 16px; }
+        a { color: #9945FF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul, ol { margin: 12px 0 16px 24px; }
+        li { margin-bottom: 6px; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+        th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #1a1a2e; }
+        th { color: #14F195; }
+        .subtitle { color: #888; font-size: 0.9em; margin-bottom: 24px; }
+        .highlight { background: #18182E; border-left: 3px solid #9945FF; padding: 16px; margin: 16px 0; border-radius: 4px; }
+        .warning { background: #2E1818; border-left: 3px solid #ff4444; padding: 16px; margin: 16px 0; border-radius: 4px; }
+        .green { background: #182E1E; border-left: 3px solid #14F195; padding: 16px; margin: 16px 0; border-radius: 4px; }
+        nav { margin-bottom: 32px; }
+        nav a { margin-right: 16px; }
+        .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #1a1a2e; color: #666; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="copyright.html">Copyright</a>
+    <a href="license.html">License</a>
+    <a href="disclaimer.html">Disclaimer</a>
+    <a href="sanctions.html">Sanctions</a>
+</nav>
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">Last updated: February 2026</p>
+
+<!-- 1. Introduction -->
+<h2>1. Introduction</h2>
+<p>Sol Rosary ("the App") is a virtual rosary prayer companion application for Android devices. The App provides guided rosary prayers, mystery meditations, saint quotes, and devotional tools to support Catholic prayer life. Sol Rosary also offers optional Solana wallet connection for Saga Genesis Token (SGT) verification via the Sign In With Solana (SIWS) protocol.</p>
+<p>This Privacy Policy explains how Sol Rosary handles information when you use our App. We are committed to protecting your privacy and being transparent about our data practices. As you will read below, Sol Rosary is designed with a privacy-first architecture: we do not collect, store, transmit, or process any personal data.</p>
+<p>This policy applies to all users of the Sol Rosary application, regardless of location or jurisdiction.</p>
+
+<!-- 2. Data Controller -->
+<h2>2. Data Controller</h2>
+<p>The data controller responsible for the App is:</p>
+<div class="highlight">
+    <p><strong>MidMightBit Games</strong><br>
+    Melbourne, VIC, Australia<br>
+    Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+</div>
+<p>For all privacy-related enquiries, requests, or complaints, please contact us at the email address above.</p>
+
+<!-- 3. Data We Collect -->
+<h2>3. Data We Collect</h2>
+<div class="green">
+    <p><strong>Sol Rosary collects no personal data whatsoever.</strong></p>
+</div>
+<p>We do not collect, store, transmit, or process any of the following:</p>
+<ul>
+    <li>Names, email addresses, phone numbers, or any personally identifiable information (PII)</li>
+    <li>Device identifiers, advertising IDs, or hardware identifiers</li>
+    <li>IP addresses or network information</li>
+    <li>Location data (coordinates, GPS, or geolocation)</li>
+    <li>Usage analytics, behavioural data, or interaction logs</li>
+    <li>Browsing history or app usage patterns</li>
+    <li>Crash reports or diagnostic data</li>
+    <li>Financial information, wallet balances, or transaction history</li>
+    <li>Biometric data of any kind</li>
+    <li>Contacts, calendar data, photos, or any other on-device data</li>
+</ul>
+<p>We have no servers, databases, or cloud infrastructure that receive data from the App. There is no backend service, no user accounts, and no data pipeline of any kind.</p>
+
+<!-- 4. Local Storage -->
+<h2>4. Local Storage</h2>
+<p>Sol Rosary stores a limited amount of functional data locally on your device using Android's SharedPreferences and EncryptedSharedPreferences mechanisms. This data never leaves your device.</p>
+
+<h3>4.1 Data Stored Locally</h3>
+<table>
+    <tr>
+        <th>Data Type</th>
+        <th>Purpose</th>
+        <th>Storage Method</th>
+    </tr>
+    <tr>
+        <td>App settings and preferences</td>
+        <td>Remember your chosen settings (e.g., prayer speed, haptic feedback, notification preferences)</td>
+        <td>SharedPreferences</td>
+    </tr>
+    <tr>
+        <td>Prayer progress</td>
+        <td>Track your position within a rosary session so you can resume</td>
+        <td>SharedPreferences</td>
+    </tr>
+    <tr>
+        <td>Favourite prayers or meditations</td>
+        <td>Save your preferred selections for quick access</td>
+        <td>SharedPreferences</td>
+    </tr>
+    <tr>
+        <td>Wallet verification status</td>
+        <td>Remember whether SGT verification was completed (optional feature)</td>
+        <td>EncryptedSharedPreferences</td>
+    </tr>
+    <tr>
+        <td>Notification schedules</td>
+        <td>Store prayer reminder times set by you</td>
+        <td>SharedPreferences</td>
+    </tr>
+</table>
+
+<h3>4.2 No Synchronisation</h3>
+<p>Local data is not synchronised to any server, cloud service, or third-party platform. It exists solely on your device and is fully removed when you uninstall the App or clear its data through your device settings.</p>
+
+<!-- 5. Network Requests & Third-Party APIs -->
+<h2>5. Network Requests &amp; Third-Party APIs</h2>
+<p>Sol Rosary makes minimal network requests, limited to the following:</p>
+
+<h3>5.1 Solana RPC (Wallet Verification Only)</h3>
+<div class="highlight">
+    <p><strong>Endpoint:</strong> api.mainnet-beta.solana.com<br>
+    <strong>Purpose:</strong> Verify Saga Genesis Token (SGT) ownership when you optionally connect a Solana wallet<br>
+    <strong>Data sent:</strong> Wallet public address only (no PII)<br>
+    <strong>When:</strong> Only when you explicitly initiate wallet connection via SIWS</p>
+</div>
+<p>A Solana wallet public address is a pseudonymous blockchain identifier. It is not linked to your real-world identity within our App. We do not store, log, or transmit this address to any server we control. The RPC request is made directly from your device to the Solana network.</p>
+
+<h3>5.2 Solana Mobile Wallet Adapter (MWA)</h3>
+<p>Wallet connection uses the Solana Mobile Wallet Adapter protocol with Sign In With Solana (SIWS). This communication occurs locally between the App and your installed wallet app (e.g., Solflare, Phantom) via Android intents. No data is sent to MidMightBit Games servers.</p>
+
+<h3>5.3 No Other Network Requests</h3>
+<p>Sol Rosary does not make any other network requests. There are no analytics endpoints, advertising networks, crash reporting services, remote configuration servers, or any other external connections.</p>
+
+<!-- 6. No Accounts, No Analytics, No Advertising, No Tracking -->
+<h2>6. No Accounts, No Analytics, No Advertising, No Tracking</h2>
+<ul>
+    <li><strong>No Accounts:</strong> Sol Rosary does not require or offer user account creation. There is no registration, login, or authentication system (apart from optional wallet verification via SIWS).</li>
+    <li><strong>No Analytics:</strong> We do not use Google Analytics, Firebase Analytics, Mixpanel, Amplitude, or any other analytics platform. We do not collect usage statistics, session data, screen views, or interaction events.</li>
+    <li><strong>No Advertising:</strong> Sol Rosary contains no advertisements. We do not integrate any advertising SDKs, ad networks, or mediation platforms. There are no ad identifiers collected or shared.</li>
+    <li><strong>No Tracking:</strong> We do not use cookies, tracking pixels, fingerprinting, or any other tracking technology. We do not build user profiles or track behaviour across apps or websites.</li>
+</ul>
+
+<!-- 7. Permissions -->
+<h2>7. Permissions</h2>
+<p>Sol Rosary requests the following Android permissions, each for a specific and limited purpose:</p>
+
+<table>
+    <tr>
+        <th>Permission</th>
+        <th>Purpose</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td><code>INTERNET</code></td>
+        <td>Solana RPC access</td>
+        <td>Required to communicate with the Solana blockchain for optional wallet/SGT verification. No personal data is transmitted.</td>
+    </tr>
+    <tr>
+        <td><code>ACCESS_COARSE_LOCATION</code></td>
+        <td>Sanctions screening only</td>
+        <td>Used exclusively to determine whether the device is located in a sanctioned region. Location data is checked locally on-device against a list of sanctioned jurisdictions. <strong>Location is never stored, logged, recorded, or transmitted to any server.</strong> The check is performed once and the result (permitted/blocked) is retained locally as a boolean value only.</td>
+    </tr>
+    <tr>
+        <td><code>POST_NOTIFICATIONS</code></td>
+        <td>Prayer reminders</td>
+        <td>Allows the App to send local notifications for prayer reminders that you configure. Notifications are generated entirely on-device. No notification data is sent externally.</td>
+    </tr>
+    <tr>
+        <td><code>VIBRATE</code></td>
+        <td>Haptic feedback</td>
+        <td>Provides tactile feedback during prayer bead progression. Purely a local device function.</td>
+    </tr>
+    <tr>
+        <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+        <td>Notification rescheduling</td>
+        <td>Allows the App to re-register your prayer reminder notifications after your device restarts. Without this permission, scheduled reminders would be lost on reboot.</td>
+    </tr>
+</table>
+
+<p>No permission is used to collect, store, or transmit personal data. Each permission serves a specific functional purpose as described above.</p>
+
+<!-- 8. Automated Decision-Making -->
+<h2>8. Automated Decision-Making</h2>
+<p>Sol Rosary performs one form of automated decision-making: sanctions compliance screening.</p>
+
+<h3>8.1 How Sanctions Screening Works</h3>
+<p>When the App starts, it may check your device's SIM card country, mobile carrier information, and/or system locale settings to determine whether you are located in or associated with a sanctioned jurisdiction. This check is:</p>
+<ul>
+    <li><strong>Performed entirely on-device</strong> — no data is sent to any external server</li>
+    <li><strong>Privacy-preserving</strong> — the raw location/carrier/locale data is compared locally against a static list of sanctioned regions and immediately discarded</li>
+    <li><strong>Non-identifying</strong> — only a boolean result (permitted or blocked) is retained</li>
+</ul>
+<p>If the screening determines that you are in a sanctioned region, access to the App will be restricted. This is required for compliance with Australian sanctions law, US OFAC regulations, and EU restrictive measures.</p>
+
+<h3>8.2 No Profiling</h3>
+<p>Sol Rosary does not engage in any profiling, behavioural analysis, automated scoring, or algorithmic decision-making beyond the sanctions screening described above.</p>
+
+<!-- 9. Children's Privacy -->
+<h2>9. Children's Privacy</h2>
+<p>Sol Rosary is not directed at children under the age of 13. We do not knowingly collect any information from children under 13. Since the App collects no personal data from any user, there is no risk of inadvertent collection of children's data.</p>
+<p>If you believe a child under 13 is using the App in a manner that concerns you, please contact us at <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. However, since we collect no data, there is no data to delete.</p>
+<p>The App complies with the US Children's Online Privacy Protection Act (COPPA), the EU General Data Protection Regulation (GDPR) provisions on children's consent (Article 8), and the Australian Privacy Act 1988 as it applies to minors.</p>
+
+<!-- 10. International Data Transfers -->
+<h2>10. International Data Transfers</h2>
+<div class="green">
+    <p><strong>No personal data leaves your device.</strong> Therefore, there are no international data transfers.</p>
+</div>
+<p>Since Sol Rosary does not collect, process, or store personal data on any server, the question of international data transfers does not arise. There is no data to transfer between jurisdictions. Your locally stored preferences remain on your device in your jurisdiction at all times.</p>
+<p>The only network communication (Solana RPC requests) involves a pseudonymous wallet public address sent directly from your device to the decentralised Solana network. This is not a transfer of personal data as defined by the GDPR, CCPA, or equivalent regulations.</p>
+
+<!-- 11. Data Security -->
+<h2>11. Data Security</h2>
+<p>Although Sol Rosary does not transmit personal data, we take reasonable measures to protect locally stored information:</p>
+<ul>
+    <li><strong>Encrypted wallet data:</strong> Any wallet verification status is stored using Android's EncryptedSharedPreferences, which employs AES-256 encryption via the Android Keystore system.</li>
+    <li><strong>Standard local storage:</strong> Non-sensitive preferences (prayer progress, settings) use Android's standard SharedPreferences, protected by the Android application sandbox which prevents other apps from accessing this data.</li>
+    <li><strong>No remote attack surface:</strong> Because we have no servers, there is no remote database to breach, no API to exploit, and no cloud storage to compromise.</li>
+    <li><strong>Minimal data principle:</strong> We store only what is functionally necessary for the App to operate as expected.</li>
+</ul>
+
+<!-- 12. Your Rights -->
+<h2>12. Your Rights</h2>
+<p>Depending on your jurisdiction, you may have various rights concerning your personal data. Since Sol Rosary collects no personal data, most of these rights are automatically satisfied. We set out below how each major privacy framework applies:</p>
+
+<h3>12.1 European Union &mdash; General Data Protection Regulation (GDPR)</h3>
+<p>Under the GDPR, you have the right to access, rectify, erase, restrict processing, data portability, and object to processing of your personal data. Since Sol Rosary collects and processes no personal data:</p>
+<ul>
+    <li><strong>Right of access (Art. 15):</strong> There is no personal data held about you to access.</li>
+    <li><strong>Right to rectification (Art. 16):</strong> There is no personal data to correct.</li>
+    <li><strong>Right to erasure (Art. 17):</strong> No personal data exists on our systems. Local data on your device can be erased by uninstalling the App or clearing its data.</li>
+    <li><strong>Right to restriction of processing (Art. 18):</strong> No processing of personal data occurs.</li>
+    <li><strong>Right to data portability (Art. 20):</strong> There is no personal data to port.</li>
+    <li><strong>Right to object (Art. 21):</strong> There is no data processing to object to.</li>
+    <li><strong>Rights related to automated decision-making (Art. 22):</strong> The only automated decision (sanctions screening) is necessary for compliance with legal obligations and does not process personal data.</li>
+</ul>
+<p>Legal basis for any processing: Legitimate interest (Art. 6(1)(f)) for sanctions compliance.</p>
+
+<h3>12.2 United States &mdash; California Consumer Privacy Act / California Privacy Rights Act (CCPA/CPRA)</h3>
+<p>Under the CCPA/CPRA, California residents have rights regarding personal information. Since Sol Rosary does not collect, sell, or share personal information:</p>
+<ul>
+    <li><strong>Right to know:</strong> We collect no personal information.</li>
+    <li><strong>Right to delete:</strong> No personal information is held. Uninstall the App to remove all local data.</li>
+    <li><strong>Right to opt-out of sale/sharing:</strong> We do not sell or share personal information with third parties.</li>
+    <li><strong>Right to non-discrimination:</strong> We do not discriminate against users exercising their privacy rights.</li>
+    <li><strong>Right to correct:</strong> There is no personal information to correct.</li>
+    <li><strong>Right to limit use of sensitive personal information:</strong> We do not collect sensitive personal information.</li>
+</ul>
+<p>Sol Rosary does not constitute a "business" under the CCPA as we do not meet the applicable thresholds, but we voluntarily respect these rights for all users.</p>
+
+<h3>12.3 Australia &mdash; Privacy Act 1988</h3>
+<p>Under the Australian Privacy Act 1988 and the Australian Privacy Principles (APPs), you have rights regarding your personal information. As Sol Rosary collects no personal information:</p>
+<ul>
+    <li><strong>APP 12 (Access):</strong> There is no personal information to access.</li>
+    <li><strong>APP 13 (Correction):</strong> There is no personal information to correct.</li>
+    <li><strong>APP 5 (Notification):</strong> This Privacy Policy serves as notification of our practices.</li>
+    <li><strong>APP 8 (Cross-border disclosure):</strong> No personal information is disclosed to overseas recipients.</li>
+</ul>
+<p>Complaints may be directed to the Office of the Australian Information Commissioner (OAIC) at <a href="https://www.oaic.gov.au">www.oaic.gov.au</a>.</p>
+
+<h3>12.4 Brazil &mdash; Lei Geral de Prote&ccedil;&atilde;o de Dados (LGPD)</h3>
+<p>Under Brazil's LGPD, data subjects have rights including confirmation of processing, access, correction, anonymisation, portability, deletion, and information about sharing. Since Sol Rosary collects no personal data, all of these rights are inherently satisfied. You may contact us or Brazil's National Data Protection Authority (ANPD) with any enquiries.</p>
+
+<h3>12.5 Japan &mdash; Act on the Protection of Personal Information (APPI)</h3>
+<p>Under Japan's APPI, individuals have the right to request disclosure, correction, suspension of use, and deletion of personal data. Sol Rosary holds no personal data, and thus these rights are automatically fulfilled. Enquiries may be directed to us or the Personal Information Protection Commission (PPC).</p>
+
+<h3>12.6 South Korea &mdash; Personal Information Protection Act (PIPA)</h3>
+<p>Under South Korea's PIPA, data subjects have rights including access, correction, deletion, and suspension of processing. Since we collect no personal information, these rights are inherently satisfied. The Personal Information Protection Commission (PIPC) oversees PIPA compliance.</p>
+
+<h3>12.7 Thailand &mdash; Personal Data Protection Act (PDPA)</h3>
+<p>Under Thailand's PDPA, data subjects have rights of access, rectification, erasure, restriction, portability, and objection. Sol Rosary collects no personal data, so these rights are automatically met.</p>
+
+<h3>12.8 Singapore &mdash; Personal Data Protection Act (PDPA)</h3>
+<p>Under Singapore's PDPA, individuals have rights of access and correction regarding personal data held by organisations. Sol Rosary holds no personal data. Enquiries may be directed to us or the Personal Data Protection Commission (PDPC).</p>
+
+<!-- 13. Data Retention -->
+<h2>13. Data Retention</h2>
+<p>Sol Rosary does not retain any personal data on any server or cloud service. All App data is stored locally on your device.</p>
+<ul>
+    <li><strong>Local data persistence:</strong> Settings, prayer progress, and preferences persist on your device for as long as the App is installed.</li>
+    <li><strong>Deletion:</strong> You can delete all App data at any time by uninstalling Sol Rosary or clearing the App's data through your device's Settings &gt; Apps &gt; Sol Rosary &gt; Clear Data.</li>
+    <li><strong>No backups:</strong> We do not back up your data. If your device's system backup includes App data, that is governed by your device manufacturer's and/or Google's backup policies, not ours.</li>
+</ul>
+
+<!-- 14. Do Not Track -->
+<h2>14. Do Not Track</h2>
+<p>Sol Rosary honours Do Not Track (DNT) browser signals and similar privacy preferences. In practice, this is inherently satisfied because we do not track users in any way, regardless of whether a DNT signal is present. There is no tracking to disable.</p>
+
+<!-- 15. Local Storage Disclosure (ePrivacy Directive) -->
+<h2>15. Local Storage Disclosure (ePrivacy Directive)</h2>
+<p>In compliance with the EU ePrivacy Directive (2002/58/EC as amended by 2009/136/EC), we disclose that Sol Rosary stores data locally on your device using Android's SharedPreferences and EncryptedSharedPreferences mechanisms.</p>
+<p>This local storage is used exclusively for:</p>
+<ul>
+    <li>Functional purposes essential to providing the service you requested (prayer progress, settings, preferences)</li>
+    <li>Security purposes (encrypted wallet verification status)</li>
+</ul>
+<p>This storage falls under the "strictly necessary" exemption of Article 5(3) of the ePrivacy Directive, as it is required for the App to function as expected by the user. No consent is required for this functional storage.</p>
+<p>No cookies, web storage, or tracking technologies are used.</p>
+
+<!-- 16. Changes to This Policy -->
+<h2>16. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. When we make changes:</p>
+<ul>
+    <li>The "Last updated" date at the top of this policy will be revised.</li>
+    <li>Material changes will be communicated through the App or on our website.</li>
+    <li>Your continued use of the App after changes are posted constitutes acceptance of the revised policy.</li>
+</ul>
+<p>We encourage you to review this policy periodically. Given that Sol Rosary collects no personal data, substantive changes to this policy are unlikely.</p>
+
+<!-- 17. Governing Law -->
+<h2>17. Governing Law</h2>
+<p>This Privacy Policy is governed by and construed in accordance with the laws of the Commonwealth of Australia and the State of New South Wales. Any disputes arising from or relating to this policy shall be subject to the exclusive jurisdiction of the courts of New South Wales, Australia.</p>
+<p>This choice of law does not deprive you of any mandatory consumer protections available under the laws of your country of residence, where those protections cannot be excluded by contract.</p>
+
+<!-- 18. Contact -->
+<h2>18. Contact</h2>
+<p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+<div class="highlight">
+    <p><strong>MidMightBit Games</strong><br>
+    Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+</div>
+<p>We will endeavour to respond to all enquiries within 30 days.</p>
+
+<div class="footer">
+    <p>&copy; 2026 MidMightBit Games. All rights reserved.<br>
+    Sol Rosary is developed by MidMightBit Games, Melbourne, VIC, Australia.</p>
+</div>
+
+</body>
+</html>

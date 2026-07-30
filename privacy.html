@@ -40,12 +40,12 @@
 </nav>
 
 <h1>Privacy Policy</h1>
-<p class="subtitle">Last updated: February 2026</p>
+<p class="subtitle">Last updated: July 2026</p>
 
 <!-- 1. Introduction -->
 <h2>1. Introduction</h2>
 <p>Sol Rosary ("the App") is a virtual rosary prayer companion application for Android devices. The App provides guided rosary prayers, mystery meditations, saint quotes, and devotional tools to support Catholic prayer life. Sol Rosary also offers optional Solana wallet connection for Saga Genesis Token (SGT) verification via the Sign In With Solana (SIWS) protocol.</p>
-<p>This Privacy Policy explains how Sol Rosary handles information when you use our App. We are committed to protecting your privacy and being transparent about our data practices. As you will read below, Sol Rosary is designed with a privacy-first architecture: we do not collect, store, transmit, or process any personal data.</p>
+<p>This Privacy Policy explains how Sol Rosary handles information when you use our App. We are committed to protecting your privacy and being transparent about our data practices. Sol Rosary is designed with a privacy-first architecture: we collect no personal data and no prayer content. The App's only external usage signal is a small, anonymous, aggregate analytics event (for example, that the App was opened, or that a prayer was completed) — described in full in Section 5. These events carry no identifier of any kind and cannot be linked back to you.</p>
 <p>This policy applies to all users of the Sol Rosary application, regardless of location or jurisdiction.</p>
 
 <!-- 2. Data Controller -->
@@ -61,22 +61,24 @@
 <!-- 3. Data We Collect -->
 <h2>3. Data We Collect</h2>
 <div class="green">
-    <p><strong>Sol Rosary collects no personal data whatsoever.</strong></p>
+    <p><strong>Sol Rosary collects no personal data.</strong> The only data that leaves your device is a stream of anonymous, aggregate usage events that cannot be linked to you (see Section 5.3).</p>
 </div>
 <p>We do not collect, store, transmit, or process any of the following:</p>
 <ul>
     <li>Names, email addresses, phone numbers, or any personally identifiable information (PII)</li>
     <li>Device identifiers, advertising IDs, or hardware identifiers</li>
-    <li>IP addresses or network information</li>
-    <li>Location data (coordinates, GPS, or geolocation)</li>
-    <li>Usage analytics, behavioural data, or interaction logs</li>
-    <li>Browsing history or app usage patterns</li>
+    <li>Your IP address (see Section 5.3 — it is used transiently by our analytics provider to derive an approximate country and is never stored by us or logged in our records)</li>
+    <li>Precise location data (coordinates, GPS, or geolocation)</li>
+    <li>Any per-user or per-device usage profile, behavioural log, or session history</li>
+    <li>Prayer content, intentions, favourites, streaks, or any devotional activity you record</li>
+    <li>Browsing history or cross-app activity</li>
     <li>Crash reports or diagnostic data</li>
     <li>Financial information, wallet balances, or transaction history</li>
+    <li>Your Solana wallet address (it is never sent to any server we control — see Section 5.1)</li>
     <li>Biometric data of any kind</li>
     <li>Contacts, calendar data, photos, or any other on-device data</li>
 </ul>
-<p>We have no servers, databases, or cloud infrastructure that receive data from the App. There is no backend service, no user accounts, and no data pipeline of any kind.</p>
+<p>The App sends anonymous, aggregate analytics events to a backend service we operate for the sole purpose of understanding how many people use the App and in which countries. This service records <strong>only</strong> counts — never any identifier, and never anything that could single you out. It is described in full in Section 5.3.</p>
 
 <!-- 4. Local Storage -->
 <h2>4. Local Storage</h2>
@@ -135,16 +137,34 @@
 <h3>5.2 Solana Mobile Wallet Adapter (MWA)</h3>
 <p>Wallet connection uses the Solana Mobile Wallet Adapter protocol with Sign In With Solana (SIWS). This communication occurs locally between the App and your installed wallet app (e.g., Solflare, Phantom) via Android intents. No data is sent to MidMightBit Games servers.</p>
 
-<h3>5.3 No Other Network Requests</h3>
-<p>Sol Rosary does not make any other network requests. There are no analytics endpoints, advertising networks, crash reporting services, remote configuration servers, or any other external connections.</p>
+<h3>5.3 Anonymous Aggregate Analytics</h3>
+<div class="highlight">
+    <p><strong>Endpoint:</strong> sol-rosary-analytics.vercel.app<br>
+    <strong>Purpose:</strong> Understand how many people use the App and in which countries, so we can maintain and improve it<br>
+    <strong>Data sent by the App:</strong> A single event name only (e.g. <code>app_open</code>), with no accompanying data<br>
+    <strong>When:</strong> On app open, and at a small number of milestone moments (see below)</p>
+</div>
+<p>Sol Rosary sends anonymous usage "pings" to an analytics service that we operate on Vercel's edge network. This is the only backend service the App communicates with. It is engineered so that it is <strong>technically incapable of identifying you</strong>:</p>
+<ul>
+    <li><strong>The App sends only an event name.</strong> The complete request body is a single word such as <code>app_open</code>. No user ID, no device ID, no wallet address, no advertising ID, no session token, and no prayer content is ever attached.</li>
+    <li><strong>We never receive or store your IP address.</strong> As with any internet request, your device's IP is visible to the Vercel network that routes the request. Vercel's edge uses it to derive an approximate country and city and passes only that coarse country/city to our service as request headers. Neither Vercel (on our behalf) nor our code writes your IP address into our database — only the derived country and city are kept.</li>
+    <li><strong>We store only aggregate counts.</strong> The database holds rows of the form "event <em>X</em> happened <em>N</em> times in country <em>Y</em> on day <em>Z</em>." There is no row that represents you, your device, or any single session. Individual events are not retained — only running totals.</li>
+    <li><strong>No profiles, no linkage.</strong> Because nothing identifying is ever transmitted, events cannot be tied together into a profile, tied to your wallet, or tied to your identity.</li>
+</ul>
+<p>The events the App reports are limited to: opening the App; accepting the in-app disclaimer; completing onboarding; completing a prayer; connecting or disconnecting a wallet; the result of an optional SGT check (found / not found); enabling prayer reminders; and being blocked by the sanctions screen. Each is sent as a bare event name with no further data.</p>
+<p>You can independently verify exactly what is collected. Our live, unauthenticated aggregate figures are published at <a href="https://sol-rosary-analytics.vercel.app/public-stats">sol-rosary-analytics.vercel.app/public-stats</a> — this is the complete extent of the data we hold.</p>
+<p>Because these events are anonymous and aggregate, they do not constitute personal data once recorded (GDPR Recital 26). Where the transient edge processing of an IP address is treated as personal data, our legal basis is our legitimate interest (GDPR Article 6(1)(f)) in understanding App usage and reach, balanced against the negligible privacy impact of a system that stores no identifiers.</p>
 
-<!-- 6. No Accounts, No Analytics, No Advertising, No Tracking -->
-<h2>6. No Accounts, No Analytics, No Advertising, No Tracking</h2>
+<h3>5.4 No Other Network Requests</h3>
+<p>Apart from the Solana RPC (Section 5.1), the Mobile Wallet Adapter (Section 5.2), and the anonymous analytics described above, Sol Rosary makes no other network requests. There are no advertising networks, crash reporting services, remote configuration servers, third-party trackers, or any other external connections.</p>
+
+<!-- 6. No Accounts, No Third-Party Analytics, No Advertising, No Tracking -->
+<h2>6. No Accounts, No Third-Party Analytics, No Advertising, No Tracking</h2>
 <ul>
     <li><strong>No Accounts:</strong> Sol Rosary does not require or offer user account creation. There is no registration, login, or authentication system (apart from optional wallet verification via SIWS).</li>
-    <li><strong>No Analytics:</strong> We do not use Google Analytics, Firebase Analytics, Mixpanel, Amplitude, or any other analytics platform. We do not collect usage statistics, session data, screen views, or interaction events.</li>
+    <li><strong>No Third-Party Analytics SDKs:</strong> We do not use Google Analytics, Firebase Analytics, Mixpanel, Amplitude, or any other third-party analytics SDK. The only usage measurement is our own first-party, anonymous, aggregate event counter described in Section 5.3, which collects no identifiers and no session data.</li>
     <li><strong>No Advertising:</strong> Sol Rosary contains no advertisements. We do not integrate any advertising SDKs, ad networks, or mediation platforms. There are no ad identifiers collected or shared.</li>
-    <li><strong>No Tracking:</strong> We do not use cookies, tracking pixels, fingerprinting, or any other tracking technology. We do not build user profiles or track behaviour across apps or websites.</li>
+    <li><strong>No Tracking:</strong> We do not use cookies, tracking pixels, fingerprinting, or any other tracking technology. We do not build user profiles and we do not track behaviour across apps or websites. Our analytics cannot follow you — it stores only anonymous aggregate counts and holds nothing that identifies a device or a person.</li>
 </ul>
 
 <!-- 7. Permissions -->
@@ -159,8 +179,8 @@
     </tr>
     <tr>
         <td><code>INTERNET</code></td>
-        <td>Solana RPC access</td>
-        <td>Required to communicate with the Solana blockchain for optional wallet/SGT verification. No personal data is transmitted.</td>
+        <td>Solana RPC access and anonymous analytics</td>
+        <td>Required to communicate with the Solana blockchain for optional wallet/SGT verification, and to send the anonymous, aggregate usage events described in Section 5.3. No personal data is transmitted.</td>
     </tr>
     <tr>
         <td><code>ACCESS_COARSE_LOCATION</code></td>
@@ -205,15 +225,16 @@
 <!-- 9. Children's Privacy -->
 <h2>9. Children's Privacy</h2>
 <p>Sol Rosary is not directed at children under the age of 13. We do not knowingly collect any information from children under 13. Since the App collects no personal data from any user, there is no risk of inadvertent collection of children's data.</p>
-<p>If you believe a child under 13 is using the App in a manner that concerns you, please contact us at <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. However, since we collect no data, there is no data to delete.</p>
+<p>If you believe a child under 13 is using the App in a manner that concerns you, please contact us at <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. However, since we collect no personal data, there is no personal data to delete.</p>
 <p>The App complies with the US Children's Online Privacy Protection Act (COPPA), the EU General Data Protection Regulation (GDPR) provisions on children's consent (Article 8), and the Australian Privacy Act 1988 as it applies to minors.</p>
 
 <!-- 10. International Data Transfers -->
 <h2>10. International Data Transfers</h2>
 <div class="green">
-    <p><strong>No personal data leaves your device.</strong> Therefore, there are no international data transfers.</p>
+    <p><strong>No personal data leaves your device.</strong> The only data transmitted is anonymous, aggregate analytics that does not identify you.</p>
 </div>
-<p>Since Sol Rosary does not collect, process, or store personal data on any server, the question of international data transfers does not arise. There is no data to transfer between jurisdictions. Your locally stored preferences remain on your device in your jurisdiction at all times.</p>
+<p>Because Sol Rosary transmits no personal data, there is no international transfer of <em>personal</em> data to consider. Your locally stored preferences, prayer progress, and intentions remain on your device in your jurisdiction at all times.</p>
+<p>The anonymous analytics events described in Section 5.3 are processed on Vercel's globally distributed edge network and stored in managed storage operated through Vercel, which may be located outside your country. Because these events contain no identifier and are stored only as aggregate counts, they do not constitute personal data once recorded, and their processing is not an international transfer of personal data within the meaning of the GDPR, CCPA, or equivalent regulations. Vercel acts as our infrastructure provider under its own data-protection commitments.</p>
 <p>The only network communication (Solana RPC requests) involves a pseudonymous wallet public address sent directly from your device to the decentralised Solana network. This is not a transfer of personal data as defined by the GDPR, CCPA, or equivalent regulations.</p>
 
 <!-- 11. Data Security -->
@@ -222,7 +243,7 @@
 <ul>
     <li><strong>Encrypted wallet data:</strong> Any wallet verification status is stored using Android's EncryptedSharedPreferences, which employs AES-256 encryption via the Android Keystore system.</li>
     <li><strong>Standard local storage:</strong> Non-sensitive preferences (prayer progress, settings) use Android's standard SharedPreferences, protected by the Android application sandbox which prevents other apps from accessing this data.</li>
-    <li><strong>No remote attack surface:</strong> Because we have no servers, there is no remote database to breach, no API to exploit, and no cloud storage to compromise.</li>
+    <li><strong>Minimal remote attack surface:</strong> The only backend we operate is the anonymous analytics service (Section 5.3). It holds no personal data — only aggregate event counts by country and day — so there is no personal information in it to breach, and it receives no wallet address, prayer content, or device identifier that could be exposed.</li>
     <li><strong>Minimal data principle:</strong> We store only what is functionally necessary for the App to operate as expected.</li>
 </ul>
 
@@ -238,10 +259,10 @@
     <li><strong>Right to erasure (Art. 17):</strong> No personal data exists on our systems. Local data on your device can be erased by uninstalling the App or clearing its data.</li>
     <li><strong>Right to restriction of processing (Art. 18):</strong> No processing of personal data occurs.</li>
     <li><strong>Right to data portability (Art. 20):</strong> There is no personal data to port.</li>
-    <li><strong>Right to object (Art. 21):</strong> There is no data processing to object to.</li>
+    <li><strong>Right to object (Art. 21):</strong> We hold no personal data to object to. The anonymous analytics of Section 5.3 records no identifier and so cannot be tied to you; if you nonetheless wish it to stop, you may block network access to <code>sol-rosary-analytics.vercel.app</code> at the device or network level, and the App continues to function normally.</li>
     <li><strong>Rights related to automated decision-making (Art. 22):</strong> The only automated decision (sanctions screening) is necessary for compliance with legal obligations and does not process personal data.</li>
 </ul>
-<p>Legal basis for any processing: Legitimate interest (Art. 6(1)(f)) for sanctions compliance.</p>
+<p>Legal basis for processing: legitimate interest (Art. 6(1)(f)) for both sanctions compliance and the anonymous, aggregate usage analytics described in Section 5.3. The recorded analytics data is anonymous and aggregate (GDPR Recital 26) and is not personal data.</p>
 
 <h3>12.2 United States &mdash; California Consumer Privacy Act / California Privacy Rights Act (CCPA/CPRA)</h3>
 <p>Under the CCPA/CPRA, California residents have rights regarding personal information. Since Sol Rosary does not collect, sell, or share personal information:</p>
